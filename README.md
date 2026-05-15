@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 Voice-Controlled Browser
 
 A Python-based voice-controlled browser automation tool that lets you navigate, scroll, search, and interact with your browser using voice commands. Built with AI-ready design for easy integration with future speech-to-text (STT) models.
@@ -210,4 +209,4 @@ Add multi-step commands and conditional actions.
 Add form filling automation and advanced tab management.
 
 Continuous learning from user commands for personalized shortcuts.
->>>>>>> 8dcaeafbbf2f179dcff76816a0ac4f67af1b2352
+

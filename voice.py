@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import sounddevice as sd
 import speech_recognition as sr
 
@@ -34,7 +33,7 @@ def listen_to_voice(duration=3):
     except Exception as e:
         print("Error:", e)
         return ""
-=======
+
 import sounddevice as sd
 import speech_recognition as sr
 
@@ -70,4 +69,4 @@ def listen_to_voice(duration=3):
     except Exception as e:
         print("Error:", e)
         return ""
->>>>>>> 8dcaeafbbf2f179dcff76816a0ac4f67af1b2352
+

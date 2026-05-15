@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Python
 __pycache__/
 *.pyc
@@ -29,7 +28,7 @@ Thumbs.db
 # Backup files
 *.bak
 *.swp
-=======
+
 # Python
 __pycache__/
 *.pyc
@@ -60,4 +59,4 @@ Thumbs.db
 # Backup files
 *.bak
 *.swp
->>>>>>> 8dcaeafbbf2f179dcff76816a0ac4f67af1b2352
+

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import pyautogui
 import pyperclip
 import pygetwindow as gw
@@ -127,7 +126,7 @@ def perform_action(cmd):
         pyautogui.hotkey("ctrl", "v")
         print(f"Finding text: {value}")
         speak(f"Finding {value} on page")
-=======
+
 import pyautogui
 import pyperclip
 import pygetwindow as gw
@@ -256,4 +255,4 @@ def perform_action(cmd):
         pyautogui.hotkey("ctrl", "v")
         print(f"Finding text: {value}")
         speak(f"Finding {value} on page")
->>>>>>> 8dcaeafbbf2f179dcff76816a0ac4f67af1b2352
+

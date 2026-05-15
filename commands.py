@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import re
 
 def parse_command(text):
@@ -76,7 +75,7 @@ def parse_command(text):
 
     # ---- Fallback ----
     return {"action": "UNKNOWN", "value": text}
-=======
+
 import re
 
 def parse_command(text):
@@ -154,4 +153,4 @@ def parse_command(text):
 
     # ---- Fallback ----
     return {"action": "UNKNOWN", "value": text}
->>>>>>> 8dcaeafbbf2f179dcff76816a0ac4f67af1b2352
+
